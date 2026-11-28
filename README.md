@@ -6,11 +6,13 @@ Computer Engineering, Drexel University | Graduating June 2027
 
 I develop electronics and the software that controls physical systems, from circuit design and MCU bring-up to real-time control algorithms and bench validation.
 
+**[View full engineering portfolio (PDF)](Full_Portfolio.pdf)** · [Download PDF](https://raw.githubusercontent.com/Mahad-Faisal/engineering-portfolio/main/Full_Portfolio.pdf)
+
 ## Selected engineering work
 
 | Project | Focus | Work samples |
 | --- | --- | --- |
-| **Dragon Drive** | Dual-channel SiC traction inverter, six-layer gate-driver PCB, motor controls | [Design portfolio (PDF)](Dragon_Drive_Design_Portfolio.pdf) · [KiCad project](hardware/Shai-Hulud-Rev1/) |
+| **Dragon Drive** | Dual-channel SiC traction inverter, six-layer gate-driver PCB, motor controls | [KiCad project](PCB_Hardware/Shai-Hulud-Rev1/) · [Schematic PDF](PCB_Hardware/Shai-Hulud-Rev1/schematic.pdf) |
 | **Formula SAE battery management** | STM32/FreeRTOS, pack and segment board bring-up, adaptive estimation, CAN and HIL | [Project overview](projects/battery-management.md) · [Battery modeling code](https://github.com/Mahad-Faisal/BMS) |
 | **Rheem Manufacturing** | Commercial motor-drive firmware, EMI troubleshooting, RTOS migration | [Engineering experience](projects/rheem.md) |
 | **Battery estimation research** | Bounded neural correction, adaptive EKF, Cortex-M85 inference | [Research overview](projects/embedded-estimation.md) |
@@ -20,9 +22,9 @@ I develop electronics and the software that controls physical systems, from circ
 
 Leading a three-person team developing a dual-channel SiC traction inverter with design targets of 600 V, 100 A RMS per channel and 20 kHz switching. My work includes the six-layer isolated gate-driver card, power-stage architecture, DC-link parasitic modeling, sensing, hardware fault protection and dual-core RA8T2 control architecture.
 
-[![Gate-driver PCB](hardware/Shai-Hulud-Rev1/preview.png)](hardware/Shai-Hulud-Rev1/)
+[![Gate-driver PCB](PCB_Hardware/Shai-Hulud-Rev1/preview.png)](PCB_Hardware/Shai-Hulud-Rev1/)
 
-[Full design portfolio](Dragon_Drive_Design_Portfolio.pdf) · [Schematic PDF](hardware/Shai-Hulud-Rev1/schematic.pdf) · [Native PCB and schematic files](hardware/Shai-Hulud-Rev1/)
+[Full engineering portfolio](Full_Portfolio.pdf) · [Schematic PDF](PCB_Hardware/Shai-Hulud-Rev1/schematic.pdf) · [Native PCB and schematic files](PCB_Hardware/Shai-Hulud-Rev1/)
 
 ## Other code
 
