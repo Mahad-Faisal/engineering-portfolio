@@ -13,7 +13,7 @@ I develop electronics and the software that controls physical systems, from circ
 | Project | Focus | Work samples |
 | --- | --- | --- |
 | **Dragon Drive** | Dual-channel SiC traction inverter, six-layer gate-driver PCB, motor controls | [KiCad project](PCB_Hardware/Shai-Hulud-Rev1/) · [Schematic PDF](PCB_Hardware/Shai-Hulud-Rev1/schematic.pdf) |
-| **Formula SAE battery management** | STM32/FreeRTOS, pack and segment board bring-up, adaptive estimation, CAN and HIL | [Project overview](projects/battery-management.md) · [Battery modeling code](https://github.com/Mahad-Faisal/BMS) |
+| **Formula SAE battery management** | STM32/FreeRTOS, pack and segment board bring-up, adaptive estimation, CAN and HIL | [Project overview](projects/battery-management.md) · [Battery system code](https://github.com/Drexel-Racing-Formula-SAE-EV/DER26-AMS/tree/dev-defactoMain) |
 | **Rheem Manufacturing** | Commercial motor-drive firmware, EMI troubleshooting, RTOS migration | [Engineering experience](projects/rheem.md) |
 | **Battery estimation research** | Bounded neural correction, adaptive EKF, Cortex-M85 inference | [Research overview](projects/embedded-estimation.md) |
 | **Zephyr RTOS** | MCU drivers, DSP acceleration, embedded ML and peripheral validation | [Upstream contributions](projects/zephyr.md) |
