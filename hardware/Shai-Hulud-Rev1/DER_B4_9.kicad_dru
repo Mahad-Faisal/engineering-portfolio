@@ -1,0 +1,34 @@
+(version 1)
+
+# Kept from B4.7: TI DFC0032A HV example land pattern, 0.60 mm pitch, 0.41 mm lands (same-footprint pads only).
+(rule "DFC0032A vendor land pattern"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('U301') && B.memberOfFootprint('U301')) || (A.memberOfFootprint('U501') && B.memberOfFootprint('U501')))")
+    (constraint clearance (min 0.185mm)))
+
+# ---- Standard mechanically drilled PCB, through vias only
+(rule "Through vias only"
+    (condition "A.Type == 'Via' && A.Via_Type != 'Through'")
+    (constraint disallow via))
+(rule "Standard via size"
+    (condition "A.Type == 'Via'")
+    (constraint hole_size (min 0.3mm))
+    (constraint via_diameter (min 0.5mm)))
+# ---- GLV-to-TS design margin. Native DRC checks same-layer clearance.
+# The projected audit separately checks the spacing across all copper layers.
+(rule "GLV to TS"
+    (condition "A.hasNetclass('GLV') && (B.hasNetclass('TS_H') || B.hasNetclass('TS_L'))")
+    (constraint clearance (min 4.1mm)))
+(rule "TS high side to TS low side"
+    (condition "A.hasNetclass('TS_H') && B.hasNetclass('TS_L')")
+    (constraint clearance (min 4.0mm)))
+# ---- GLV band underside (draw a rule area named GLV_BAND on B.Cu, x 35-92, y 57-79, keepout tracks + pours, vias allowed)
+(rule "Nothing but via barrels on B.Cu in the GLV band"
+    (layer "B.Cu")
+    (condition "A.Type != 'Via' && A.intersectsArea('GLV_BAND')")
+    (constraint disallow track zone pad footprint))
+
+# Board functional spacing target for both raw switch-voltage DESAT nets.
+(rule "Raw DESAT to other outer-layer copper"
+    (layer outer)
+    (condition "(A.NetName == 'DESAT_H' || A.NetName == 'DESAT_L') && A.NetName != B.NetName")
+    (constraint clearance (min 4.1mm)))

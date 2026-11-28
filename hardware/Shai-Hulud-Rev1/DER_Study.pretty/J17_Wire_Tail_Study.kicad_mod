@@ -1,0 +1,173 @@
+(footprint "J17_Wire_Tail_Study"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "J17"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "213ee487-20b2-47ca-874a-8b392565dffc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "20 solder lands / mechanical study"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "96f6f16d-48a8-4055-81a0-78e14e0555cb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d622d4cd-675c-4a53-a73f-3026156d6595")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eb7fc368-691f-437a-b2c4-fb02ed640c6d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd circle
+		(at -14.93 -3.019999)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "b80989a0-448c-4a34-bb9c-07a84b45db27")
+	)
+	(pad "2" smd circle
+		(at -14.93 -0.48)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "a303baef-4ac2-45e0-a85a-953d35a00a7d")
+	)
+	(pad "3" smd circle
+		(at -12.39 -3.019999)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "e2fa1e35-f011-4739-a39a-d9894e4a1d17")
+	)
+	(pad "4" smd circle
+		(at -12.39 -0.48)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "a9864bd0-68dd-4905-a002-f7530fcfa596")
+	)
+	(pad "5" smd circle
+		(at -9.85 -3.019999)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "aeeebcdb-494c-48cf-b187-8f9fce9ed10a")
+	)
+	(pad "6" smd circle
+		(at -9.85 -0.48)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "f86f1650-0875-44d4-963c-4eb0aee91b72")
+	)
+	(pad "7" smd circle
+		(at -7.31 -3.019999)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "34f10557-ad53-4660-8abb-7f60ab419bb4")
+	)
+	(pad "8" smd circle
+		(at -7.31 -0.48)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "0ca8bb6c-c631-41bf-a44a-b266bcee5b05")
+	)
+	(pad "9" smd circle
+		(at -4.77 -3.019999)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "d1ed7fc5-16d9-497f-bfd8-9ada5361cc1d")
+	)
+	(pad "10" smd circle
+		(at -5.52 -1.23)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "9dc092c0-9daa-43df-8db2-e04071674c97")
+	)
+	(pad "11" smd circle
+		(at -2.229999 -3.019999)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "a3fb437a-04c5-46a1-91f2-a5e28511d42b")
+	)
+	(pad "12" smd circle
+		(at -2.229999 0.019999)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "c964ab46-a509-4c13-ba69-467890974f07")
+	)
+	(pad "13" smd circle
+		(at 0.81 -2.519999)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "ad60ce4d-dc42-44f0-9cdb-418d4d5f0c5f")
+	)
+	(pad "14" smd circle
+		(at 0.31 -0.48)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "346318ed-9544-4cbc-a74d-004fbe19a066")
+	)
+	(pad "15" smd circle
+		(at 2.849999 -3.019999)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "21a0c15c-7b57-4b5a-b39f-392c4698fc9c")
+	)
+	(pad "16" smd circle
+		(at 2.849999 -0.48)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "a1ca0b9b-553f-42b6-8502-7b27576b5da5")
+	)
+	(pad "17" smd circle
+		(at 5.39 -3.019999)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "f80966b3-271a-4518-88fb-8d3643db901b")
+	)
+	(pad "18" smd circle
+		(at 5.39 -0.48)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "d15c0ceb-af3a-4794-920d-a1d0e145d0a4")
+	)
+	(pad "19" smd circle
+		(at 7.93 -3.019999)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "c1c17a74-6ecc-46e8-aa49-16bfa1e48a26")
+	)
+	(pad "20" smd circle
+		(at 9.18 -0.48)
+		(size 1.55 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "ec137779-6e83-4238-816b-3cc6b2d8aa5c")
+	)
+	(embedded_fonts no)
+)
