@@ -1,7 +1,6 @@
 # Formula SAE — Accumulator Management System
 
-[Portfolio home](../README.md) · [Public battery modeling and telemetry code](https://github.com/Mahad-Faisal/BMS)
-
+[Portfolio home](../README.md) 
 I own accumulator management firmware development and hardware bring-up for Drexel Electric Racing. The system monitors a 75s6p lithium-ion accumulator and communicates battery operating limits and faults to the vehicle controller.
 
 ## My work
